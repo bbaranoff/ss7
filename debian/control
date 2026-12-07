@@ -1,0 +1,15 @@
+Source: osmo-banc-ss7
+Section: net
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/ss7
+Rules-Requires-Root: no
+
+Package: osmo-banc-ss7
+Architecture: all
+Depends: ${misc:Depends}, bash, python3
+Description: GSM bench module ss7: several operators: the SS7 interconnection and its console
+ A logical module of the GSM bench, taken out of osmo-operator. Its files are
+ installed as they are into /opt/GSM/ss7.
