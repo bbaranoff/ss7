@@ -32,7 +32,7 @@ module runs from `/opt/GSM/ss7` and is in `osmo-operator-full`.
 
 To do: paths and dependencies on the other modules, real `Depends`, commands in `/usr/bin`, the PPA.
 
-## Files (34)
+## Files (40)
 
 | file | in osmo-operator |
 |---|---|
@@ -43,6 +43,12 @@ To do: paths and dependencies on the other modules, real `Depends`, commands in 
 | `checks/diag-stp-operator.sh` | same path |
 | `checks/ss7_check.sh` | same path |
 | `checks/wan_ss7_check.sh` | same path |
+| `checks/_mode.sh` | same path (added 2026-12-12: osmo-gtk runs it; `_mode.sh` also looked for in `/opt/GSM/ss7/checks`) |
+| `checks/annuaire.sh` | same path (added 2026-12-12: osmo-gtk runs it; `_mode.sh` also looked for in `/opt/GSM/ss7/checks`) |
+| `checks/check_all.sh` | same path (added 2026-12-12: osmo-gtk runs it; `_mode.sh` also looked for in `/opt/GSM/ss7/checks`) |
+| `checks/global_check.sh` | same path (added 2026-12-12: osmo-gtk runs it; `_mode.sh` also looked for in `/opt/GSM/ss7/checks`) |
+| `checks/operator_summary.sh` | same path (added 2026-12-12: osmo-gtk runs it; `_mode.sh` also looked for in `/opt/GSM/ss7/checks`) |
+| `checks/vty-debug-dump.sh` | same path (added 2026-12-12: osmo-gtk runs it; `_mode.sh` also looked for in `/opt/GSM/ss7/checks`) |
 | `data/desktop/osmo-multi.desktop` | same path |
 | `data/osmo-multi.svg` | same path |
 | `doc/README-ss7.md` | same path |
